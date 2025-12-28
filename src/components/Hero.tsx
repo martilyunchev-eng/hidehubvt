@@ -1,0 +1,79 @@
+import { Star, Wifi, Car, Coffee, Waves, Droplets } from "lucide-react";
+import { BookingButton } from "./BookingButton";
+import apartment1 from "@/assets/apartment-1.png";
+
+const features = [
+  { icon: Waves, label: "Закрит басейн" },
+  { icon: Droplets, label: "Спа зона" },
+  { icon: Car, label: "Безплатен паркинг" },
+  { icon: Wifi, label: "WiFi 126 Mbps" },
+  { icon: Coffee, label: "Закуска" },
+];
+
+export const Hero = () => {
+  return (
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src={apartment1}
+          alt="Hide Hub Guest Apartments - модерен апартамент за гости във Велико Търново"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/70 to-foreground/40" />
+      </div>
+
+      {/* Content */}
+      <div className="container-custom relative z-10 py-20">
+        <div className="max-w-2xl text-background">
+          {/* Rating Badge */}
+          <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 animate-fade-up">
+            <Star size={18} className="text-primary" fill="currentColor" />
+            <span className="font-semibold">9.9/10</span>
+            <span className="text-background/70 text-sm">от Booking.com</span>
+          </div>
+
+          {/* H1 - SEO Optimized */}
+          <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            Апартаменти за гости Hide Hub – уютно настаняване във Велико Търново
+          </h1>
+
+          <p className="text-lg md:text-xl text-background/80 mb-8 animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            Открийте луксозни апартаменти със спа център, закрит басейн и изключителен комфорт в сърцето на историческия град.
+          </p>
+
+          {/* Features */}
+          <div className="flex flex-wrap gap-3 mb-8 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            {features.map((feature) => (
+              <div
+                key={feature.label}
+                className="flex items-center gap-2 bg-background/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm"
+              >
+                <feature.icon size={16} className="text-primary" />
+                <span>{feature.label}</span>
+              </div>
+            ))}
+          </div>
+
+          {/* CTA */}
+          <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.4s" }}>
+            <BookingButton variant="large" />
+            <a
+              href="#apartments"
+              className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-background border-2 border-background/30 rounded-lg hover:bg-background/10 transition-all"
+            >
+              Разгледай апартаментите
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Scroll Indicator */}
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+        <div className="w-6 h-10 border-2 border-background/30 rounded-full flex justify-center pt-2">
+          <div className="w-1.5 h-3 bg-background/50 rounded-full" />
+        </div>
+      </div>
+    </section>
+  );
+};
