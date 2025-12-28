@@ -1,13 +1,226 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Layout } from "@/components/Layout";
+import { Hero } from "@/components/Hero";
+import { AmenityCard } from "@/components/AmenityCard";
+import { TestimonialCard } from "@/components/TestimonialCard";
+import { BookingButton } from "@/components/BookingButton";
+import { Link } from "react-router-dom";
+import { 
+  Waves, 
+  Droplets, 
+  Car, 
+  Wifi, 
+  Coffee, 
+  Thermometer,
+  ArrowRight,
+  MapPin,
+  Clock,
+  Star
+} from "lucide-react";
+
+import apartment2 from "@/assets/apartment-2.png";
+import apartment3 from "@/assets/apartment-3.png";
+
+const amenities = [
+  {
+    icon: Waves,
+    title: "Закрит басейн",
+    description: "Отпуснете се в нашия закрит басейн с контролирана температура.",
+  },
+  {
+    icon: Droplets,
+    title: "Парна баня",
+    description: "Релаксирайте в модерната парна баня за пълно отпускане.",
+  },
+  {
+    icon: Car,
+    title: "Безплатен паркинг",
+    description: "Частен паркинг на място, без допълнително заплащане.",
+  },
+  {
+    icon: Wifi,
+    title: "Бърз WiFi",
+    description: "Високоскоростен интернет 126 Mbps за работа или забавление.",
+  },
+  {
+    icon: Coffee,
+    title: "Закуска на бюфет",
+    description: "Вкусна закуска с местни специалитети всяка сутрин.",
+  },
+  {
+    icon: Thermometer,
+    title: "Климатизация",
+    description: "Климатик във всяко помещение за идеална температура.",
+  },
+];
+
+const testimonials = [
+  {
+    quote: "Перфектно място за почивка! Басейнът и спа зоната са невероятни. Определено ще се върнем!",
+    author: "Мария",
+    country: "България",
+    rating: 5,
+  },
+  {
+    quote: "The best place we stayed in Bulgaria. Amazing hospitality and the spa facilities are top notch!",
+    author: "Thomas",
+    country: "Germany",
+    rating: 5,
+  },
+  {
+    quote: "Чисто, уютно и с прекрасна локация близо до центъра. Препоръчвам горещо!",
+    author: "Георги",
+    country: "България",
+    rating: 5,
+  },
+];
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <Layout>
+      {/* Hero Section */}
+      <Hero />
+
+      {/* Apartments Preview Section */}
+      <section id="apartments" className="section-padding bg-secondary">
+        <div className="container-custom">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+              Модерни апартаменти за <span className="text-gradient">незабравим престой</span>
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Нашите апартаменти за гости съчетават модерен дизайн с домашен уют за вашето идеално настаняване във Велико Търново.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 mb-12">
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
+              <img
+                src={apartment2}
+                alt="Уютна спалня в апартамент Hide Hub Велико Търново"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
+              <img
+                src={apartment3}
+                alt="Закрит басейн и спа зона в Hide Hub Guest Apartments"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div className="flex items-center gap-4 p-4 bg-card rounded-lg">
+              <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center">
+                <MapPin className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <p className="font-semibold">Централна локация</p>
+                <p className="text-sm text-muted-foreground">До Царевец и центъра</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4 p-4 bg-card rounded-lg">
+              <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center">
+                <Clock className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <p className="font-semibold">Гъвкаво настаняване</p>
+                <p className="text-sm text-muted-foreground">Check-in от 14:00</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4 p-4 bg-card rounded-lg sm:col-span-2 lg:col-span-1">
+              <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center">
+                <Star className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <p className="font-semibold">Оценка 9.9/10</p>
+                <p className="text-sm text-muted-foreground">от Booking.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="text-center">
+            <Link
+              to="/apartments"
+              className="inline-flex items-center gap-2 text-primary font-semibold hover:gap-3 transition-all"
+            >
+              Вижте всички детайли за апартаментите
+              <ArrowRight size={20} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Amenities Section */}
+      <section className="section-padding">
+        <div className="container-custom">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+              Удобства и услуги
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Всичко необходимо за вашия комфорт и релаксация по време на престоя.
+            </p>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {amenities.map((amenity) => (
+              <AmenityCard key={amenity.title} {...amenity} />
+            ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <Link
+              to="/spa"
+              className="inline-flex items-center gap-2 text-primary font-semibold hover:gap-3 transition-all"
+            >
+              Разгледайте спа зоната
+              <ArrowRight size={20} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="section-padding bg-accent">
+        <div className="container-custom">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+              Какво казват нашите гости
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Над 200 отзива с отлична оценка в Booking.com
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {testimonials.map((testimonial, index) => (
+              <TestimonialCard key={index} {...testimonial} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="section-padding bg-primary text-primary-foreground">
+        <div className="container-custom text-center">
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+            Готови за незабравим престой?
+          </h2>
+          <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
+            Резервирайте вашия апартамент за гости сега и се насладете на комфорта на Hide Hub във Велико Търново.
+          </p>
+          <BookingButton 
+            variant="outline"
+            className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
+          >
+            Резервирай в Booking
+          </BookingButton>
+        </div>
+      </section>
+    </Layout>
   );
 };
 
