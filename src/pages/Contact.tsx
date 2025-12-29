@@ -1,7 +1,11 @@
 import { Layout } from "@/components/Layout";
 import { ContactForm } from "@/components/ContactForm";
+import { ReservationForm } from "@/components/ReservationForm";
 import { BookingButton } from "@/components/BookingButton";
-import { MapPin, Clock, Star } from "lucide-react";
+import { MapPin, Clock, Star, Phone } from "lucide-react";
+
+const PHONE_NUMBER = "089 676 4655";
+const PHONE_LINK = "tel:0896764655";
 
 const Contact = () => {
   return (
@@ -67,6 +71,27 @@ const Contact = () => {
                 </div>
               </div>
 
+              {/* Phone Card */}
+              <div className="bg-card rounded-xl border border-border p-8">
+                <div className="flex items-start gap-4">
+                  <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center shrink-0">
+                    <Phone className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-lg font-semibold mb-2">Телефон</h3>
+                    <a 
+                      href={PHONE_LINK}
+                      className="text-primary font-semibold text-lg hover:underline"
+                    >
+                      {PHONE_NUMBER}
+                    </a>
+                    <p className="text-muted-foreground text-sm mt-1">
+                      Обадете се за бърза връзка
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               {/* Hours Card */}
               <div className="bg-card rounded-xl border border-border p-8">
                 <div className="flex items-start gap-4">
@@ -100,6 +125,25 @@ const Contact = () => {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Direct Reservation Section */}
+      <section className="section-padding bg-secondary">
+        <div className="container-custom">
+          <div className="max-w-2xl mx-auto">
+            <div className="text-center mb-8">
+              <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+                Директна резервация
+              </h2>
+              <p className="text-muted-foreground">
+                Изпратете заявка за резервация директно до нас. Ще се свържем с вас за потвърждение.
+              </p>
+            </div>
+            <div className="bg-card rounded-xl border border-border p-8">
+              <ReservationForm />
             </div>
           </div>
         </div>

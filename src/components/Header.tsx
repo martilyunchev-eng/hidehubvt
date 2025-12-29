@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
@@ -13,6 +13,8 @@ const navLinks = [
 ];
 
 const BOOKING_URL = "https://www.booking.com/hotel/bg/hide-hub-guest-apart.bg.html";
+const PHONE_NUMBER = "089 676 4655";
+const PHONE_LINK = "tel:0896764655";
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -48,8 +50,15 @@ export const Header = () => {
             ))}
           </div>
 
-          {/* Desktop CTA */}
-          <div className="hidden lg:block">
+          {/* Desktop Phone & CTA */}
+          <div className="hidden lg:flex items-center gap-4">
+            <a 
+              href={PHONE_LINK} 
+              className="flex items-center gap-2 text-foreground hover:text-primary transition-colors font-medium"
+            >
+              <Phone className="w-4 h-4" />
+              <span>{PHONE_NUMBER}</span>
+            </a>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
               <Button className="btn-booking">
                 Резервирай в Booking
@@ -85,6 +94,13 @@ export const Header = () => {
                   {link.label}
                 </Link>
               ))}
+              <a 
+                href={PHONE_LINK}
+                className="flex items-center justify-center gap-2 py-3 text-primary font-medium"
+              >
+                <Phone className="w-5 h-5" />
+                <span>{PHONE_NUMBER}</span>
+              </a>
               <a 
                 href={BOOKING_URL} 
                 target="_blank" 
