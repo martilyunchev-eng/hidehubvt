@@ -7,7 +7,6 @@ import { Calendar } from "@/components/ui/calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { CalendarIcon, Send } from "lucide-react";
 import { format } from "date-fns";
-import { bg } from "date-fns/locale";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
 
@@ -104,7 +103,7 @@ export const ReservationForm = () => {
                 )}
               >
                 <CalendarIcon className="mr-2 h-4 w-4" />
-                {checkInDate ? format(checkInDate, "PPP", { locale: bg }) : "Изберете дата"}
+                {checkInDate ? format(checkInDate, "dd.MM.yyyy") : "Изберете дата"}
               </Button>
             </PopoverTrigger>
             <PopoverContent className="w-auto p-0" align="start">
@@ -132,7 +131,7 @@ export const ReservationForm = () => {
                 )}
               >
                 <CalendarIcon className="mr-2 h-4 w-4" />
-                {checkOutDate ? format(checkOutDate, "PPP", { locale: bg }) : "Изберете дата"}
+                {checkOutDate ? format(checkOutDate, "dd.MM.yyyy") : "Изберете дата"}
               </Button>
             </PopoverTrigger>
             <PopoverContent className="w-auto p-0" align="start">
