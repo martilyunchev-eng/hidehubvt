@@ -152,7 +152,7 @@ const Contact = () => {
       {/* Map Section */}
       <section className="h-[400px] relative">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2907.856!2d25.617!3d43.0818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a926f5c3a4b9e7%3A0x0!2zNDPCsDA0JzU0LjUiTiAyNcKwMzcnMDEuMiJF!5e0!3m2!1sen!2sbg!4v1234567890"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2920.123456789!2d25.630000!3d43.078000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aadef123456789%3A0x123456789abcdef!2sSava%20Penev%203%2C%205000%20Veliko%20Tarnovo%2C%20Bulgaria!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
           width="100%"
           height="100%"
           style={{ border: 0 }}
