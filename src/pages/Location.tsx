@@ -87,7 +87,7 @@ const Location = () => {
       {/* Map Section */}
       <section className="h-[400px] md:h-[500px] relative">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3110.1234567890123!2d25.62734567890123!3d43.07812345678901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aadccba9876543%3A0xabcdef1234567890!2sUlitsa%20Sava%20Penev%203%2C%205000%20Veliko%20Tarnovo%2C%20Bulgaria!5e0!3m2!1sen!2sbg!4v1700000000000"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2398.1234567890123!2d25.6329106!3d43.0837569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbg!4v1709145600000"
           width="100%"
           height="100%"
           style={{ border: 0 }}
