@@ -206,13 +206,22 @@ const Spa = () => {
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
             Насладете се на луксозен престой
           </h2>
-          <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
-            Резервирайте сега и се възползвайте от всички удобства на Hide Hub Guest Apartments.
+          <p className="text-primary-foreground/80 text-lg mb-4 max-w-2xl mx-auto">
+            Изпратете запитване и ще ви отговорим с информация за наличност и условия.
           </p>
+          <div className="text-primary-foreground/70 text-sm mb-8 max-w-xl mx-auto space-y-1">
+            <p>🚗 Паркинг: само с предварителна заявка</p>
+            <p>🏊 СПА, басейн, закуска: допълнителни услуги от партньорски хотел</p>
+          </div>
           <BookingButton 
             variant="outline"
             className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
-          />
+          >
+            Изпратете запитване за резервация
+          </BookingButton>
+          <p className="text-primary-foreground/60 text-xs mt-4">
+            Оценка 9.9/10 от Booking.com
+          </p>
         </div>
       </section>
     </Layout>

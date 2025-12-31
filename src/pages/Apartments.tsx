@@ -136,17 +136,21 @@ const Apartments = () => {
             Резервирайте вашия апартамент
           </h2>
           <p className="text-primary-foreground/80 text-lg mb-4 max-w-2xl mx-auto">
-            Проверете наличността и резервирайте директно от този сайт – финализирането става чрез Booking.com.
+            Изпратете запитване директно чрез нашата форма. След потвърждение ще получите информация за наличност и условия.
           </p>
-          <p className="text-primary-foreground/90 text-base font-medium mb-8 max-w-xl mx-auto bg-primary-foreground/10 rounded-lg px-4 py-3">
-            ✓ Официалният и препоръчителен начин за резервация
-          </p>
+          <div className="text-primary-foreground/70 text-sm mb-8 max-w-xl mx-auto space-y-1">
+            <p>🚗 Паркинг: само с предварителна заявка</p>
+            <p>🏊 СПА, басейн, закуска: допълнителни услуги от партньорски хотел, по желание и срещу доплащане</p>
+          </div>
           <BookingButton 
             variant="outline"
             className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
           >
-            Резервирай в Booking.com
+            Изпратете запитване за резервация
           </BookingButton>
+          <p className="text-primary-foreground/60 text-xs mt-4">
+            Оценка 9.9/10 от Booking.com
+          </p>
         </div>
       </section>
     </Layout>
