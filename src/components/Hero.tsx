@@ -57,7 +57,9 @@ export const Hero = () => {
 
           {/* CTA */}
           <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.4s" }}>
-            <BookingButton variant="large" />
+            <BookingButton variant="large">
+              Изпратете запитване за резервация
+            </BookingButton>
             <a
               href="#apartments"
               className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-background border-2 border-background/30 rounded-lg hover:bg-background/10 transition-all"

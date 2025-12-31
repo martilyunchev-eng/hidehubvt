@@ -1,8 +1,6 @@
-import { ExternalLink } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ExternalLink, Send } from "lucide-react";
 import { cn } from "@/lib/utils";
-
-const BOOKING_URL = "https://www.booking.com/hotel/bg/hide-hub-guest-apart.bg.html";
+import { Link } from "react-router-dom";
 
 interface BookingButtonProps {
   className?: string;
@@ -13,7 +11,7 @@ interface BookingButtonProps {
 export const BookingButton = ({ 
   className, 
   variant = "default",
-  children = "Резервирай в Booking" 
+  children = "Изпратете запитване" 
 }: BookingButtonProps) => {
   const baseStyles = "btn-booking";
   
@@ -24,14 +22,12 @@ export const BookingButton = ({
   };
 
   return (
-    <a
-      href={BOOKING_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+    <Link
+      to="/contact#reservation"
       className={cn(baseStyles, variantStyles[variant], className)}
     >
       {children}
-      <ExternalLink size={18} />
-    </a>
+      <Send size={18} />
+    </Link>
   );
 };

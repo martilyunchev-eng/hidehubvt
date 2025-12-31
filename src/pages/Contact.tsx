@@ -1,8 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { ContactForm } from "@/components/ContactForm";
 import { ReservationForm } from "@/components/ReservationForm";
-import { BookingButton } from "@/components/BookingButton";
-import { MapPin, Clock, Star, Phone } from "lucide-react";
+import { MapPin, Clock, Star, Phone, Send } from "lucide-react";
 
 const PHONE_NUMBER = "089 676 4655";
 const PHONE_LINK = "tel:0896764655";
@@ -44,14 +43,18 @@ const Contact = () => {
               {/* Quick Booking */}
               <div className="bg-primary text-primary-foreground rounded-xl p-8">
                 <h3 className="font-display text-xl font-semibold mb-4">
-                  Бърза резервация
+                  Резервирайте директно
                 </h3>
                 <p className="text-primary-foreground/80 mb-6">
-                  За най-бързо и лесно резервиране, използвайте Booking.com
+                  Основният начин за резервация е чрез формата по-долу. Ще ви отговорим с информация за наличност и условия.
                 </p>
-                <BookingButton 
-                  className="w-full bg-primary-foreground text-primary hover:bg-primary-foreground/90"
-                />
+                <a 
+                  href="#reservation"
+                  className="btn-booking w-full bg-primary-foreground text-primary hover:bg-primary-foreground/90"
+                >
+                  Към формата за резервация
+                  <Send className="w-4 h-4" />
+                </a>
               </div>
 
               {/* Location Card */}
@@ -131,16 +134,21 @@ const Contact = () => {
       </section>
 
       {/* Direct Reservation Section */}
-      <section className="section-padding bg-secondary">
+      <section id="reservation" className="section-padding bg-secondary">
         <div className="container-custom">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-8">
               <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
                 Директна резервация
               </h2>
-              <p className="text-muted-foreground">
-                Изпратете заявка за резервация директно до нас. Ще се свържем с вас за потвърждение.
+              <p className="text-muted-foreground mb-4">
+                Изпратете заявка за резервация директно до нас. Ще се свържем с вас за потвърждение на наличност и условия.
               </p>
+              <div className="bg-accent rounded-lg px-4 py-3 text-sm text-muted-foreground space-y-2">
+                <p><strong>📋 Как работи:</strong> След получаване на заявката, ще ви изпратим информация за наличност и условия.</p>
+                <p><strong>🚗 Паркинг:</strong> Само с предварителна заявка при резервация.</p>
+                <p><strong>🏊 СПА зона, басейн и закуска:</strong> Допълнителни услуги от партньорски хотел, по желание и срещу доплащане.</p>
+              </div>
             </div>
             <div className="bg-card rounded-xl border border-border p-8">
               <ReservationForm />
