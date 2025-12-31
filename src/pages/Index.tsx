@@ -19,6 +19,8 @@ import {
 
 import apartment2 from "@/assets/apartment-2.png";
 import apartment3 from "@/assets/apartment-3.png";
+import apartmentInterior1 from "@/assets/apartment-interior-1.png";
+import apartmentInterior2 from "@/assets/apartment-interior-2.png";
 
 const amenities = [
   {
@@ -92,11 +94,27 @@ const Index = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
               <img
                 src={apartment2}
                 alt="Уютна спалня в апартамент Hide Hub Велико Търново"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
+              <img
+                src={apartmentInterior1}
+                alt="Всекидневна с уютна атмосфера в апартамент Hide Hub"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
+              <img
+                src={apartmentInterior2}
+                alt="Модерна кухня с бар плот в апартамент Hide Hub"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
