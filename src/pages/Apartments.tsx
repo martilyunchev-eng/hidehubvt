@@ -135,13 +135,18 @@ const Apartments = () => {
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
             Резервирайте вашия апартамент
           </h2>
-          <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
-            Проверете наличността и резервирайте директно през Booking.com за най-добри цени.
+          <p className="text-primary-foreground/80 text-lg mb-4 max-w-2xl mx-auto">
+            Проверете наличността и резервирайте директно от този сайт – финализирането става чрез Booking.com.
+          </p>
+          <p className="text-primary-foreground/90 text-base font-medium mb-8 max-w-xl mx-auto bg-primary-foreground/10 rounded-lg px-4 py-3">
+            ✓ Официалният и препоръчителен начин за резервация
           </p>
           <BookingButton 
             variant="outline"
             className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
-          />
+          >
+            Резервирай в Booking.com
+          </BookingButton>
         </div>
       </section>
     </Layout>
