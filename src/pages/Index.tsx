@@ -23,18 +23,18 @@ import apartment3 from "@/assets/apartment-3.png";
 const amenities = [
   {
     icon: Waves,
-    title: "Закрит басейн",
-    description: "Отпуснете се в нашия закрит басейн с контролирана температура.",
+    title: "Закрит басейн*",
+    description: "Достъп до закрит басейн с контролирана температура. *Допълнителна услуга от партньорски хотел.",
   },
   {
     icon: Droplets,
-    title: "Парна баня",
-    description: "Релаксирайте в модерната парна баня за пълно отпускане.",
+    title: "Парна баня*",
+    description: "Релаксирайте в модерната парна баня. *Допълнителна услуга от партньорски хотел.",
   },
   {
     icon: Car,
     title: "Безплатен паркинг",
-    description: "Частен паркинг на място, без допълнително заплащане.",
+    description: "Частен паркинг на място. Само с предварителна заявка при резервация.",
   },
   {
     icon: Wifi,
@@ -43,8 +43,8 @@ const amenities = [
   },
   {
     icon: Coffee,
-    title: "Закуска на бюфет",
-    description: "Вкусна закуска с местни специалитети всяка сутрин.",
+    title: "Закуска на бюфет*",
+    description: "Вкусна закуска с местни специалитети. *Допълнителна услуга от партньорски хотел.",
   },
   {
     icon: Thermometer,
@@ -209,14 +209,17 @@ const Index = () => {
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
             Готови за незабравим престой?
           </h2>
-          <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-primary-foreground/80 text-lg mb-6 max-w-2xl mx-auto">
             Резервирайте вашия апартамент за гости сега и се насладете на комфорта на Hide Hub във Велико Търново.
+          </p>
+          <p className="text-primary-foreground/90 text-base font-medium mb-8 max-w-xl mx-auto bg-primary-foreground/10 rounded-lg px-4 py-3">
+            📋 Резервацията започва от този сайт и се финализира чрез Booking.com – официалният и препоръчителен начин за резервация.
           </p>
           <BookingButton 
             variant="outline"
             className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
           >
-            Резервирай в Booking
+            Резервирай в Booking.com
           </BookingButton>
         </div>
       </section>

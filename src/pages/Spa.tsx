@@ -80,10 +80,16 @@ const Spa = () => {
             <h1 className="font-display text-4xl md:text-5xl font-bold mb-6">
               Спа зона и удобства за пълен релакс
             </h1>
-            <p className="text-lg text-background/80 mb-8">
-              Отпуснете се в нашата луксозна спа зона със закрит басейн и парна баня. 
+            <p className="text-lg text-background/80 mb-4">
+              Отпуснете се в луксозна спа зона със закрит басейн и парна баня. 
               Идеалното място за релаксация след разходка из историческия Велико Търново.
             </p>
+            <div className="bg-background/20 backdrop-blur-sm rounded-lg px-4 py-3 mb-8 border border-background/30">
+              <p className="text-sm text-background/90 font-medium">
+                ⚠️ Важно: СПА зоната, басейнът и закуската на бюфет НЕ са част от апартамента. 
+                Те са допълнителни услуги, предоставяни от партньорски хотел, които се ползват по желание и срещу допълнително заплащане.
+              </p>
+            </div>
             <BookingButton variant="large" />
           </div>
         </div>
@@ -96,9 +102,11 @@ const Spa = () => {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               Закрит басейн и парна баня
             </h2>
-            <p className="text-muted-foreground text-lg">
-              Нашата спа зона е създадена за вашия комфорт и релаксация. 
-              Насладете се на топла вода и пара по всяко време на годината.
+            <p className="text-muted-foreground text-lg mb-4">
+              Насладете се на топла вода и пара по всяко време на годината в партньорския ни хотел.
+            </p>
+            <p className="text-sm text-muted-foreground bg-accent rounded-lg px-4 py-2 inline-block">
+              💡 Допълнителна услуга – по желание и срещу допълнително заплащане
             </p>
           </div>
 
@@ -129,8 +137,11 @@ const Spa = () => {
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
               Закуска на бюфет
             </h2>
-            <p className="text-muted-foreground text-lg">
-              Всяка сутрин ви очаква богата закуска с местни продукти и специалитети от региона.
+            <p className="text-muted-foreground text-lg mb-4">
+              Богата закуска с местни продукти и специалитети от региона в партньорския хотел.
+            </p>
+            <p className="text-sm text-muted-foreground bg-accent rounded-lg px-4 py-2 inline-block">
+              💡 Допълнителна услуга – по желание и срещу допълнително заплащане
             </p>
           </div>
 
@@ -154,8 +165,10 @@ const Spa = () => {
               <div className="bg-card rounded-xl p-8 border border-border">
                 <h3 className="font-display text-xl font-semibold mb-4">Безплатен паркинг</h3>
                 <p className="text-muted-foreground">
-                  Частен паркинг на място за всички гости без допълнително заплащане. 
-                  Не се изисква предварителна резервация.
+                  Частен паркинг на място за всички гости без допълнително заплащане.
+                </p>
+                <p className="text-sm text-primary font-medium mt-3 bg-accent rounded px-3 py-2">
+                  ⚠️ Само с предварителна заявка при резервация
                 </p>
               </div>
               
