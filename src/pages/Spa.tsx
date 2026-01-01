@@ -84,11 +84,16 @@ const Spa = () => {
               Отпуснете се в луксозна спа зона със закрит басейн и парна баня. 
               Идеалното място за релаксация след разходка из историческия Велико Търново.
             </p>
-            <div className="bg-background/20 backdrop-blur-sm rounded-lg px-4 py-3 mb-8 border border-background/30">
-              <p className="text-sm text-background/90 font-medium">
-                ⚠️ Важно: СПА зоната, басейнът и закуската на бюфет НЕ са част от апартамента. 
-                Те са допълнителни услуги, предоставяни от партньорски хотел, които се ползват по желание и срещу допълнително заплащане.
+            <div className="bg-background/20 backdrop-blur-sm rounded-lg px-4 py-4 mb-8 border border-background/30">
+              <p className="text-sm text-background font-bold mb-2">
+                ⚠️ ВАЖНО:
               </p>
+              <ul className="text-sm text-background/90 space-y-1 list-disc list-inside">
+                <li>СПА зоната, басейнът и закуската <strong>НЕ са част от апартамента</strong></li>
+                <li>Предоставят се от <strong>външен хотел</strong></li>
+                <li>Ползват се <strong>само по желание</strong> на госта</li>
+                <li>Изискват <strong>допълнително заплащане</strong></li>
+              </ul>
             </div>
             <BookingButton variant="large" />
           </div>
@@ -103,10 +108,10 @@ const Spa = () => {
               Закрит басейн и парна баня
             </h2>
             <p className="text-muted-foreground text-lg mb-4">
-              Насладете се на топла вода и пара по всяко време на годината в партньорския ни хотел.
+              Насладете се на топла вода и пара по всяко време на годината.
             </p>
-            <p className="text-sm text-muted-foreground bg-accent rounded-lg px-4 py-2 inline-block">
-              💡 Допълнителна услуга – по желание и срещу допълнително заплащане
+            <p className="text-sm text-foreground bg-accent rounded-lg px-4 py-3 inline-block font-medium">
+              ⚠️ Услуга от външен хотел – не е включена в апартамента. По желание, срещу допълнително заплащане.
             </p>
           </div>
 
@@ -138,10 +143,10 @@ const Spa = () => {
               Закуска на бюфет
             </h2>
             <p className="text-muted-foreground text-lg mb-4">
-              Богата закуска с местни продукти и специалитети от региона в партньорския хотел.
+              Богата закуска с местни продукти и специалитети от региона.
             </p>
-            <p className="text-sm text-muted-foreground bg-accent rounded-lg px-4 py-2 inline-block">
-              💡 Допълнителна услуга – по желание и срещу допълнително заплащане
+            <p className="text-sm text-foreground bg-accent rounded-lg px-4 py-3 inline-block font-medium">
+              ⚠️ Услуга от външен хотел – не е включена в апартамента. По желание, срещу допълнително заплащане.
             </p>
           </div>
 
@@ -163,12 +168,12 @@ const Spa = () => {
             
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-card rounded-xl p-8 border border-border">
-                <h3 className="font-display text-xl font-semibold mb-4">Безплатен паркинг</h3>
-                <p className="text-muted-foreground">
-                  Частен паркинг на място за всички гости без допълнително заплащане.
+                <h3 className="font-display text-xl font-semibold mb-4">Паркинг</h3>
+                <p className="text-muted-foreground mb-3">
+                  Частен паркинг на място за гости.
                 </p>
-                <p className="text-sm text-primary font-medium mt-3 bg-accent rounded px-3 py-2">
-                  ⚠️ Само с предварителна заявка при резервация
+                <p className="text-sm text-foreground font-medium bg-accent rounded px-3 py-2">
+                  ⚠️ Само с предварителна заявка. Без заявка – не е гарантиран.
                 </p>
               </div>
               
@@ -209,9 +214,10 @@ const Spa = () => {
           <p className="text-primary-foreground/80 text-lg mb-4 max-w-2xl mx-auto">
             Изпратете запитване и ще ви отговорим с информация за наличност и условия.
           </p>
-          <div className="text-primary-foreground/70 text-sm mb-8 max-w-xl mx-auto space-y-1">
-            <p>🚗 Паркинг: само с предварителна заявка</p>
-            <p>🏊 СПА, басейн, закуска: допълнителни услуги от партньорски хотел</p>
+          <div className="text-primary-foreground/70 text-sm mb-8 max-w-xl mx-auto space-y-2 bg-primary-foreground/10 rounded-lg p-4">
+            <p className="font-medium">🚗 Паркинг: само с предварителна заявка. Без заявка – не е гарантиран.</p>
+            <p className="font-medium">🏊 СПА зона, басейн и закуска НЕ са част от апартамента.</p>
+            <p className="text-xs">Те се предоставят от външен хотел, ползват се само по желание и срещу допълнително заплащане.</p>
           </div>
           <BookingButton 
             variant="outline"

@@ -5,7 +5,7 @@ import apartment1 from "@/assets/apartment-1.png";
 const features = [
   { icon: Waves, label: "Закрит басейн*" },
   { icon: Droplets, label: "Спа зона*" },
-  { icon: Car, label: "Паркинг (с резервация)" },
+  { icon: Car, label: "Паркинг (само с предв. заявка)" },
   { icon: Wifi, label: "WiFi 126 Mbps" },
   { icon: Coffee, label: "Закуска*" },
 ];
@@ -69,9 +69,10 @@ export const Hero = () => {
           </div>
           
           {/* Clarification note */}
-          <p className="text-xs text-background/60 mt-6 animate-fade-up" style={{ animationDelay: "0.5s" }}>
-            *Допълнителни услуги от партньорски хотел, по желание и срещу заплащане
-          </p>
+          <div className="text-xs text-background/80 mt-6 animate-fade-up bg-background/10 rounded-lg px-4 py-3 max-w-lg" style={{ animationDelay: "0.5s" }}>
+            <p className="font-medium mb-1">*СПА, басейн и закуска НЕ са част от апартамента.</p>
+            <p>Предоставят се от външен хотел, по желание, срещу допълнително заплащане.</p>
+          </div>
         </div>
       </div>
 
