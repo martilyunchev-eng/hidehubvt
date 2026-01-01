@@ -59,11 +59,11 @@ export const Header = () => {
               <Phone className="w-4 h-4" />
               <span>{PHONE_NUMBER}</span>
             </a>
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+            <Link to="/contact#reservation">
               <Button className="btn-booking">
-                Резервирай в Booking
+                Изпратете запитване
               </Button>
-            </a>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
