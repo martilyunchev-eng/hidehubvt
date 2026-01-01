@@ -75,18 +75,16 @@ export const Footer = () => {
 
           {/* Booking CTA */}
           <div className="space-y-4">
-            <h4 className="font-display text-lg font-semibold">Резервация</h4>
+            <h4 className="font-display text-lg font-semibold">Директна резервация</h4>
             <p className="text-background/70 text-sm">
-              Резервирайте директно през Booking.com за най-добри цени и условия.
+              Резервирайте директно при нас за най-добри условия без комисионни.
             </p>
-            <a
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/contact#reservation"
               className="btn-booking inline-flex"
             >
-              Резервирай сега
-            </a>
+              Заявка за резервация
+            </Link>
           </div>
         </div>
 

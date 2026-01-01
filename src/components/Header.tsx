@@ -61,7 +61,7 @@ export const Header = () => {
             </a>
             <Link to="/contact#reservation">
               <Button className="btn-booking">
-                Изпратете запитване
+                Директна резервация
               </Button>
             </Link>
           </div>
@@ -101,16 +101,15 @@ export const Header = () => {
                 <Phone className="w-5 h-5" />
                 <span>{PHONE_NUMBER}</span>
               </a>
-              <a 
-                href={BOOKING_URL} 
-                target="_blank" 
-                rel="noopener noreferrer"
+              <Link 
+                to="/contact#reservation"
                 className="mt-2"
+                onClick={() => setIsMenuOpen(false)}
               >
                 <Button className="btn-booking w-full">
-                  Резервирай в Booking
+                  Директна резервация
                 </Button>
-              </a>
+              </Link>
             </div>
           </div>
         )}
