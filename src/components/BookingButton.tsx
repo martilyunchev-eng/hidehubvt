@@ -11,7 +11,7 @@ interface BookingButtonProps {
 export const BookingButton = ({ 
   className, 
   variant = "default",
-  children = "Изпратете запитване" 
+  children = "Заявка за директна резервация"
 }: BookingButtonProps) => {
   const baseStyles = "btn-booking";
   

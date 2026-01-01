@@ -32,8 +32,11 @@ const Contact = () => {
             <div className="lg:col-span-2">
               <div className="bg-card rounded-xl border border-border p-8">
                 <h2 className="font-display text-2xl font-semibold mb-6">
-                  Изпратете запитване
+                  Общо запитване
                 </h2>
+                <p className="text-muted-foreground text-sm mb-6">
+                  За въпроси, информация или специални заявки. За резервация използвайте формата по-долу.
+                </p>
                 <ContactForm />
               </div>
             </div>

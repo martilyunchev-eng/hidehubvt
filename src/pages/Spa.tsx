@@ -223,7 +223,7 @@ const Spa = () => {
             variant="outline"
             className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
           >
-            Изпратете запитване за резервация
+            Заявка за директна резервация
           </BookingButton>
           <p className="text-primary-foreground/60 text-xs mt-4">
             Оценка 9.9/10 от Booking.com
