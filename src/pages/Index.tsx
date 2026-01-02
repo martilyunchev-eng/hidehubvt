@@ -82,6 +82,43 @@ const Index = () => {
       {/* Hero Section */}
       <Hero />
 
+      {/* About Section - AI Optimized */}
+      <section className="section-padding">
+        <div className="container-custom">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-center">
+              Какво представлява Hide Hub Guest Apartments?
+            </h2>
+            <div className="prose prose-lg max-w-none text-muted-foreground space-y-4">
+              <p>
+                <strong>Hide Hub Guest Apartments</strong> е комплекс от модерни апартаменти за краткосрочно настаняване, 
+                разположен на <strong>ул. Сава Пенев 3, Велико Търново, България</strong>. Локацията е централна – 
+                на пешеходно разстояние от крепостта Царевец и историческия център на града.
+              </p>
+              <p>
+                <strong>За кого е подходящо:</strong> туристи, двойки, семейства с деца, бизнес пътници и всички, 
+                които търсят комфортно настаняване с домашна атмосфера. Домашни любимци са добре дошли.
+              </p>
+              <p>
+                <strong>Как се резервира:</strong> Резервации се правят директно чрез формата за заявка на сайта. 
+                След изпращане на заявката ще получите информация за наличност и условия. 
+                Не се изисква предплащане при запитване.
+              </p>
+              <p>
+                <strong>Какво е включено:</strong> Всеки апартамент разполага с напълно оборудвана кухня, климатик, 
+                безплатен WiFi (126 Mbps), Smart TV, модерна баня и собствен вход.
+              </p>
+              <p>
+                <strong>Какво НЕ е включено:</strong> СПА зоната, закритият басейн и закуската на бюфет 
+                НЕ са част от апартамента. Те се предоставят от външен партньорски хотел, 
+                ползват се само по желание и срещу допълнително заплащане. 
+                Паркинг е наличен само с предварителна заявка – без заявка не е гарантиран.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Apartments Preview Section */}
       <section id="apartments" className="section-padding bg-secondary">
         <div className="container-custom">
@@ -90,7 +127,8 @@ const Index = () => {
               Модерни апартаменти за <span className="text-gradient">незабравим престой</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Нашите апартаменти за гости съчетават модерен дизайн с домашен уют за вашето идеално настаняване във Велико Търново.
+              Напълно оборудвани апартаменти с кухня, WiFi, климатик и Smart TV. 
+              Оценка 9.9/10 от над 200 отзива в Booking.com.
             </p>
           </div>
 

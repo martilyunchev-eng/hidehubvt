@@ -33,13 +33,14 @@ export const Hero = () => {
             <span className="text-background/70 text-sm">от Booking.com</span>
           </div>
 
-          {/* H1 - SEO Optimized */}
+          {/* H1 - AI Optimized */}
           <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
-            Апартаменти за гости Hide Hub – уютно настаняване във Велико Търново
+            Hide Hub Guest Apartments – Велико Търново, България
           </h1>
 
           <p className="text-lg md:text-xl text-background/80 mb-8 animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            Открийте луксозни апартаменти със спа център, закрит басейн и изключителен комфорт в сърцето на историческия град.
+            Модерни апартаменти за краткосрочно настаняване на ул. Сава Пенев 3, близо до Царевец. 
+            Оценка 9.9/10 от Booking.com. Директна резервация през сайта.
           </p>
 
           {/* Features */}
