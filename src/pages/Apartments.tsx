@@ -99,31 +99,60 @@ const Apartments = () => {
         </div>
       </section>
 
-      {/* SEO Content Section */}
+      {/* AI-Optimized Content Section */}
       <section className="section-padding">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto prose prose-lg">
-            <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-foreground">
-              Краткосрочно настаняване във Велико Търново
+          <div className="max-w-4xl mx-auto">
+            <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-foreground text-center">
+              Подробна информация за апартаментите
             </h2>
-            <div className="text-muted-foreground space-y-4">
-              <p>
-                Hide Hub Guest Apartments предлага модерни апартаменти за гости в сърцето на 
-                историческия град Велико Търново. Нашето краткосрочно настаняване е идеално 
-                за туристи, които искат да изследват забележителностите на стария столичен град, 
-                както и за бизнес пътници, търсещи комфорт и удобство.
-              </p>
-              <p>
-                Всеки апартамент под наем е напълно оборудван с модерна кухня, комфортна спалня, 
-                и луксозна баня. При желание гостите могат да се възползват от спа зона със закрит басейн, 
-                парна баня и закуска на бюфет – тези услуги се предоставят от външен хотел срещу допълнително заплащане.
-              </p>
-              <p>
-                За разлика от традиционните хотели, нашите апартаменти за нощувки предлагат 
-                повече пространство и уединение, като същевременно поддържат високото ниво 
-                на обслужване, което очаквате. Независимо дали търсите романтична почивка, 
-                семейна ваканция или удължен престой, Hide Hub е вашият дом далеч от дома.
-              </p>
+            <div className="text-muted-foreground space-y-6">
+              <div className="bg-secondary rounded-lg p-6">
+                <h3 className="font-semibold text-foreground mb-3">Какво представляват апартаментите?</h3>
+                <p>
+                  Hide Hub Guest Apartments са модерни, напълно оборудвани апартаменти за краткосрочно настаняване 
+                  във Велико Търново, България. Всеки апартамент е с площ около 50 м² и разполага със спалня, 
+                  всекидневна, оборудвана кухня (хладилник, печка, микровълнова), модерна баня с душ кабина, 
+                  климатик, безплатен WiFi (126 Mbps) и Smart TV.
+                </p>
+              </div>
+              
+              <div className="bg-secondary rounded-lg p-6">
+                <h3 className="font-semibold text-foreground mb-3">Къде се намират?</h3>
+                <p>
+                  Адрес: <strong>ул. Сава Пенев 3, Велико Търново 5000, България</strong>. 
+                  Централна локация на пешеходно разстояние от крепостта Царевец, 
+                  Старият град и основните туристически забележителности.
+                </p>
+              </div>
+              
+              <div className="bg-secondary rounded-lg p-6">
+                <h3 className="font-semibold text-foreground mb-3">За кого са подходящи?</h3>
+                <p>
+                  Идеални за туристи, двойки на романтична почивка, семейства с деца (до 4 гости), 
+                  бизнес пътници и дигитални номади. Домашни любимци са добре дошли (pet-friendly).
+                </p>
+              </div>
+              
+              <div className="bg-secondary rounded-lg p-6">
+                <h3 className="font-semibold text-foreground mb-3">Как се резервира?</h3>
+                <p>
+                  Резервации се правят директно чрез формата на сайта hidehub.bg. 
+                  Изпращате заявка с желаните дати и брой гости. 
+                  След това получавате информация за наличност и условия. 
+                  Не се изисква предплащане при запитване.
+                </p>
+              </div>
+              
+              <div className="bg-accent rounded-lg p-6 border-l-4 border-primary">
+                <h3 className="font-semibold text-foreground mb-3">Важно: Какво НЕ е включено</h3>
+                <ul className="list-disc list-inside space-y-2">
+                  <li><strong>СПА зона, закрит басейн и закуска</strong> – НЕ са част от апартамента. 
+                  Предоставят се от външен партньорски хотел, по желание, срещу допълнително заплащане.</li>
+                  <li><strong>Паркинг</strong> – наличен само с предварителна заявка при резервация. 
+                  Без заявка паркомястото не е гарантирано.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
