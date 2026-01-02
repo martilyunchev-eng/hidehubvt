@@ -24,42 +24,32 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Contact Section */}
-      <section className="section-padding">
+      {/* Direct Reservation Section */}
+      <section id="reservation" className="section-padding">
         <div className="container-custom">
           <div className="grid lg:grid-cols-3 gap-12">
-            {/* Contact Form */}
+            {/* Reservation Form */}
             <div className="lg:col-span-2">
-              <div className="bg-card rounded-xl border border-border p-8">
-                <h2 className="font-display text-2xl font-semibold mb-6">
-                  Общо запитване
+              <div className="text-center mb-8">
+                <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
+                  Директна резервация
                 </h2>
-                <p className="text-muted-foreground text-sm mb-6">
-                  За въпроси, информация или специални заявки. За резервация използвайте формата по-долу.
+                <p className="text-muted-foreground mb-4">
+                  Изпратете заявка за резервация директно до нас. Ще се свържем с вас за потвърждение на наличност и условия.
                 </p>
-                <ContactForm />
+                <div className="bg-accent rounded-lg px-4 py-3 text-sm text-muted-foreground space-y-2 text-left">
+                  <p><strong>📋 Как работи:</strong> След получаване на заявката, ще ви изпратим информация за наличност и условия.</p>
+                  <p><strong>🚗 Паркинг:</strong> Само с предварителна заявка при резервация.</p>
+                  <p><strong>🏊 СПА зона, басейн и закуска:</strong> Допълнителни услуги от партньорски хотел, по желание и срещу доплащане.</p>
+                </div>
+              </div>
+              <div className="bg-card rounded-xl border border-border p-8">
+                <ReservationForm />
               </div>
             </div>
 
             {/* Contact Info Sidebar */}
             <div className="space-y-6">
-              {/* Quick Booking */}
-              <div className="bg-primary text-primary-foreground rounded-xl p-8">
-                <h3 className="font-display text-xl font-semibold mb-4">
-                  Резервирайте директно
-                </h3>
-                <p className="text-primary-foreground/80 mb-6">
-                  Основният начин за резервация е чрез формата по-долу. Ще ви отговорим с информация за наличност и условия.
-                </p>
-                <a 
-                  href="#reservation"
-                  className="btn-booking w-full bg-primary-foreground text-primary hover:bg-primary-foreground/90"
-                >
-                  Към формата за резервация
-                  <Send className="w-4 h-4" />
-                </a>
-              </div>
-
               {/* Location Card */}
               <div className="bg-card rounded-xl border border-border p-8">
                 <div className="flex items-start gap-4">
@@ -136,25 +126,20 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Direct Reservation Section */}
-      <section id="reservation" className="section-padding bg-secondary">
+      {/* General Inquiry Section */}
+      <section className="section-padding bg-secondary">
         <div className="container-custom">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-8">
-              <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
-                Директна резервация
+              <h2 className="font-display text-2xl font-semibold mb-4">
+                Общо запитване
               </h2>
-              <p className="text-muted-foreground mb-4">
-                Изпратете заявка за резервация директно до нас. Ще се свържем с вас за потвърждение на наличност и условия.
+              <p className="text-muted-foreground text-sm">
+                За въпроси, информация или специални заявки.
               </p>
-              <div className="bg-accent rounded-lg px-4 py-3 text-sm text-muted-foreground space-y-2">
-                <p><strong>📋 Как работи:</strong> След получаване на заявката, ще ви изпратим информация за наличност и условия.</p>
-                <p><strong>🚗 Паркинг:</strong> Само с предварителна заявка при резервация.</p>
-                <p><strong>🏊 СПА зона, басейн и закуска:</strong> Допълнителни услуги от партньорски хотел, по желание и срещу доплащане.</p>
-              </div>
             </div>
             <div className="bg-card rounded-xl border border-border p-8">
-              <ReservationForm />
+              <ContactForm />
             </div>
           </div>
         </div>
