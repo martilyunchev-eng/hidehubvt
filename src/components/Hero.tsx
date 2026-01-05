@@ -20,7 +20,7 @@ export const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img
           src={apartment1}
-          alt="Hide Hub Guest Apartments - модерен апартамент за гости във Велико Търново"
+          alt="Hide Hub Guest Apart - модерен апартамент за гости във Велико Търново"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/70 to-foreground/40" />
@@ -38,11 +38,11 @@ export const Hero = () => {
 
           {/* H1 - AI Optimized */}
           <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
-            Hide Hub Guest Apartments – Велико Търново, България
+            Hide Hub Guest Apart – Велико Търново, България
           </h1>
 
           <p className="text-lg md:text-xl text-background/80 mb-8 animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            Модерни апартаменти за краткосрочно настаняване на ул. Сава Пенев 3, близо до Царевец. 
+            Hide Hub Guest Apart е модерен апартамент за краткосрочно настаняване на ул. Сава Пенев 3, близо до Царевец. 
             Оценка 9.9/10 от Booking.com. Директна резервация през сайта.
           </p>
 

@@ -87,11 +87,11 @@ const Index = () => {
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-center">
-              Какво представлява Hide Hub Guest Apartments?
+              Какво представлява Hide Hub Guest Apart?
             </h2>
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-4">
               <p>
-                <strong>Hide Hub Guest Apartments</strong> е комплекс от модерни апартаменти за краткосрочно настаняване, 
+                <strong>Hide Hub Guest Apart</strong> е модерен апартамент за краткосрочно настаняване, 
                 разположен на <strong>ул. Сава Пенев 3, Велико Търново, България</strong>. Локацията е централна – 
                 на пешеходно разстояние от крепостта Царевец и историческия център на града.
               </p>
@@ -105,7 +105,7 @@ const Index = () => {
                 Не се изисква предплащане при запитване.
               </p>
               <p>
-                <strong>Какво е включено:</strong> Всеки апартамент разполага с напълно оборудвана кухня, климатик, 
+                <strong>Какво е включено:</strong> Апартаментът разполага с напълно оборудвана кухня, климатик, 
                 безплатен WiFi (126 Mbps), Smart TV, модерна баня и собствен вход.
               </p>
               <p>
@@ -160,7 +160,7 @@ const Index = () => {
             <div className="relative aspect-[4/3] rounded-xl overflow-hidden hover-lift">
               <img
                 src={apartment3}
-                alt="Закрит басейн и спа зона в Hide Hub Guest Apartments"
+                alt="Закрит басейн и спа зона в Hide Hub Guest Apart"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
