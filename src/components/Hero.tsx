@@ -2,11 +2,14 @@ import { Star, Wifi, Car, Coffee, Waves, Droplets } from "lucide-react";
 import { BookingButton } from "./BookingButton";
 import apartment1 from "@/assets/apartment-1.png";
 
-const features = [
+const mainFeatures = [
+  { icon: Wifi, label: "WiFi 126 Mbps" },
+  { icon: Car, label: "Паркинг (само с предв. заявка)" },
+];
+
+const extraFeatures = [
   { icon: Waves, label: "Закрит басейн*" },
   { icon: Droplets, label: "Спа зона*" },
-  { icon: Car, label: "Паркинг (само с предв. заявка)" },
-  { icon: Wifi, label: "WiFi 126 Mbps" },
   { icon: Coffee, label: "Закуска*" },
 ];
 
@@ -43,9 +46,9 @@ export const Hero = () => {
             Оценка 9.9/10 от Booking.com. Директна резервация през сайта.
           </p>
 
-          {/* Features */}
-          <div className="flex flex-wrap gap-3 mb-8 animate-fade-up" style={{ animationDelay: "0.3s" }}>
-            {features.map((feature) => (
+          {/* Main Features */}
+          <div className="flex flex-wrap gap-3 mb-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            {mainFeatures.map((feature) => (
               <div
                 key={feature.label}
                 className="flex items-center gap-2 bg-background/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm"
@@ -55,7 +58,19 @@ export const Hero = () => {
               </div>
             ))}
           </div>
-
+          
+          {/* Extra Features - smaller, secondary */}
+          <div className="flex flex-wrap gap-2 mb-8 animate-fade-up" style={{ animationDelay: "0.35s" }}>
+            {extraFeatures.map((feature) => (
+              <div
+                key={feature.label}
+                className="flex items-center gap-1.5 bg-background/5 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs text-background/70"
+              >
+                <feature.icon size={12} className="text-primary/70" />
+                <span>{feature.label}</span>
+              </div>
+            ))}
+          </div>
           {/* CTA */}
           <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.4s" }}>
             <BookingButton variant="large">
