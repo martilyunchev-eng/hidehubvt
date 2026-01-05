@@ -14,7 +14,7 @@ import apartment8 from "@/assets/apartment-8.png";
 const images = [
   { src: apartment1, alt: "Хол с модерна мебелировка в апартамент Hide Hub" },
   { src: apartment2, alt: "Уютна спалня с голямо легло в Hide Hub" },
-  { src: apartment3, alt: "Закрит басейн и спа зона в Hide Hub Guest Apartments" },
+  { src: apartment3, alt: "Закрит басейн и спа зона в Hide Hub Guest Apart" },
   { src: apartment4, alt: "Парна баня в спа центъра на Hide Hub" },
   { src: apartment5, alt: "Напълно оборудвана кухня в апартамента" },
   { src: apartment6, alt: "Модерна баня с душ кабина" },

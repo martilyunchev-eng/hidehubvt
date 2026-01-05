@@ -155,7 +155,7 @@ const Contact = () => {
           allowFullScreen
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          title="Карта на Hide Hub Guest Apartments"
+          title="Карта на Hide Hub Guest Apart"
         />
       </section>
     </Layout>
