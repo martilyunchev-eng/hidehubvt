@@ -44,7 +44,7 @@ export const Hero = () => {
               href="#apartments"
               className="inline-flex items-center justify-center px-8 py-4 text-lg font-medium text-background border-2 border-background/30 rounded-lg hover:bg-background/10 transition-all"
             >
-              Разгледай апартаментите
+              Разгледай апартамента
             </a>
           </div>
         </div>

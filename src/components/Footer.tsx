@@ -16,7 +16,7 @@ export const Footer = () => {
               <span className="text-primary">Hide</span> Hub
             </Link>
             <p className="text-background/70 text-sm leading-relaxed">
-              Модерен апартамент за гости във Велико Търново със спа зона, закрит басейн и уникална атмосфера.
+              Модерен апартамент за гости във Велико Търново с достъп до спа зона, закрит басейн и уникална атмосфера.
             </p>
             <div className="flex items-center gap-2 text-primary">
               <Star size={18} fill="currentColor" />
@@ -30,7 +30,7 @@ export const Footer = () => {
             <h4 className="font-display text-lg font-semibold">Навигация</h4>
             <ul className="space-y-3">
               {[
-                { href: "/apartments", label: "Апартаменти" },
+                { href: "/apartments", label: "Апартамент" },
                 { href: "/spa", label: "Спа & Удобства" },
                 { href: "/location", label: "Локация" },
                 { href: "/faq", label: "Често задавани въпроси" },

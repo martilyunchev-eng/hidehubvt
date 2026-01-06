@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 const navLinks = [
   { href: "/", label: "Начало" },
-  { href: "/apartments", label: "Апартаменти" },
+  { href: "/apartments", label: "Апартамент" },
   { href: "/spa", label: "Спа & Удобства" },
   { href: "/location", label: "Локация" },
   { href: "/faq", label: "Въпроси" },

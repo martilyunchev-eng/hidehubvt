@@ -188,7 +188,7 @@ const Spa = () => {
               <div className="bg-card rounded-xl p-8 border border-border">
                 <h3 className="font-display text-xl font-semibold mb-4">Pet-friendly</h3>
                 <p className="text-muted-foreground">
-                  Домашни любимци са добре дошли в нашите апартаменти. 
+                  Домашни любимци са добре дошли в нашия апартамент. 
                   Моля, уведомете ни предварително при резервация.
                 </p>
               </div>

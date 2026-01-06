@@ -47,11 +47,11 @@ const Apartments = () => {
         <div className="container-custom relative z-10">
           <div className="max-w-2xl text-background">
             <h1 className="font-display text-4xl md:text-5xl font-bold mb-6">
-              Луксозни апартаменти за гости във Велико Търново
+              Луксозен апартамент за гости във Велико Търново
             </h1>
             <p className="text-lg text-background/80 mb-8">
-              Модерно обзаведени апартаменти с всички удобства за краткосрочно настаняване. 
-              Перфектни за туристи, бизнес пътници и двойки търсещи комфорт.
+              Модерно обзаведен апартамент с всички удобства за краткосрочно настаняване. 
+              Перфектен за туристи, бизнес пътници и двойки търсещи комфорт.
             </p>
             <BookingButton variant="large" />
           </div>
@@ -66,7 +66,7 @@ const Apartments = () => {
               Всичко за вашия комфорт
             </h2>
             <p className="text-muted-foreground text-lg">
-              Нашите апартаменти са проектирани с внимание към всеки детайл, 
+              Нашият апартамент е проектиран с внимание към всеки детайл, 
               осигурявайки ви домашна атмосфера с хотелско обслужване.
             </p>
           </div>
@@ -91,7 +91,7 @@ const Apartments = () => {
               Галерия със снимки
             </h2>
             <p className="text-muted-foreground text-lg">
-              Разгледайте нашите апартаменти и спа зона. Кликнете върху снимка за увеличен изглед.
+              Разгледайте нашия апартамент и спа зона. Кликнете върху снимка за увеличен изглед.
             </p>
           </div>
 
@@ -104,14 +104,14 @@ const Apartments = () => {
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-foreground text-center">
-              Подробна информация за апартаментите
+              Подробна информация за апартамента
             </h2>
             <div className="text-muted-foreground space-y-6">
               <div className="bg-secondary rounded-lg p-6">
-                <h3 className="font-semibold text-foreground mb-3">Какво представляват апартаментите?</h3>
+                <h3 className="font-semibold text-foreground mb-3">Какво представлява апартаментът?</h3>
                 <p>
                   Hide Hub Guest Apart е модерен апартамент за краткосрочно настаняване 
-                  във Велико Търново, България. Всеки апартамент е с площ около 50 м² и разполага със спалня, 
+                  във Велико Търново, България. Апартаментът е с площ около 50 м² и разполага със спалня, 
                   всекидневна, оборудвана кухня (хладилник, печка, микровълнова), модерна баня с душ кабина, 
                   климатик, безплатен WiFi (126 Mbps) и Smart TV.
                 </p>
@@ -127,9 +127,9 @@ const Apartments = () => {
               </div>
               
               <div className="bg-secondary rounded-lg p-6">
-                <h3 className="font-semibold text-foreground mb-3">За кого са подходящи?</h3>
+                <h3 className="font-semibold text-foreground mb-3">За кого е подходящ?</h3>
                 <p>
-                  Идеални за туристи, двойки на романтична почивка, семейства с деца (до 4 гости), 
+                  Идеален за туристи, двойки на романтична почивка, семейства с деца (до 4 гости), 
                   бизнес пътници и дигитални номади. Домашни любимци са добре дошли (pet-friendly).
                 </p>
               </div>
