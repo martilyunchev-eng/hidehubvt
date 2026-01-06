@@ -22,6 +22,18 @@ import apartment3 from "@/assets/apartment-3.png";
 import apartmentInterior1 from "@/assets/apartment-interior-1.png";
 import apartmentInterior2 from "@/assets/apartment-interior-2.png";
 
+// Удобства за Hero секцията
+const heroMainFeatures = [
+  { icon: Wifi, label: "WiFi 126 Mbps" },
+  { icon: Car, label: "Паркинг (само с предв. заявка)" },
+];
+
+const heroExtraFeatures = [
+  { icon: Waves, label: "Закрит басейн*" },
+  { icon: Droplets, label: "Спа зона*" },
+  { icon: Coffee, label: "Закуска*" },
+];
+
 // Основни удобства (част от апартамента)
 const mainAmenities = [
   {
@@ -86,6 +98,44 @@ const Index = () => {
     <Layout>
       {/* Hero Section */}
       <Hero />
+
+      {/* Features Section - after Hero, visible after scroll */}
+      <section className="py-6 bg-secondary">
+        <div className="container-custom">
+          <div className="flex flex-col items-center gap-4">
+            {/* Main Features */}
+            <div className="flex flex-wrap justify-center gap-3">
+              {heroMainFeatures.map((feature) => (
+                <div
+                  key={feature.label}
+                  className="flex items-center gap-2 bg-card px-4 py-2 rounded-full text-sm border border-border"
+                >
+                  <feature.icon size={16} className="text-primary" />
+                  <span>{feature.label}</span>
+                </div>
+              ))}
+            </div>
+            
+            {/* Extra Features - smaller */}
+            <div className="flex flex-wrap justify-center gap-2">
+              {heroExtraFeatures.map((feature) => (
+                <div
+                  key={feature.label}
+                  className="flex items-center gap-1.5 bg-muted px-3 py-1.5 rounded-full text-xs text-muted-foreground"
+                >
+                  <feature.icon size={12} className="text-primary/70" />
+                  <span>{feature.label}</span>
+                </div>
+              ))}
+            </div>
+            
+            {/* Clarification note */}
+            <p className="text-xs text-muted-foreground text-center max-w-md">
+              *СПА, басейн и закуска НЕ са част от апартамента. Предоставят се от външен хотел, по желание, срещу допълнително заплащане.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* About Section - AI Optimized */}
       <section className="section-padding">

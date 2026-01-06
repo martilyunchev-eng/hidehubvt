@@ -1,17 +1,6 @@
-import { Star, Wifi, Car, Coffee, Waves, Droplets } from "lucide-react";
+import { Star } from "lucide-react";
 import { BookingButton } from "./BookingButton";
 import apartment1 from "@/assets/apartment-1.png";
-
-const mainFeatures = [
-  { icon: Wifi, label: "WiFi 126 Mbps" },
-  { icon: Car, label: "Паркинг (само с предв. заявка)" },
-];
-
-const extraFeatures = [
-  { icon: Waves, label: "Закрит басейн*" },
-  { icon: Droplets, label: "Спа зона*" },
-  { icon: Coffee, label: "Закуска*" },
-];
 
 export const Hero = () => {
   return (
@@ -47,7 +36,7 @@ export const Hero = () => {
           </p>
 
           {/* CTA */}
-          <div className="flex flex-col sm:flex-row gap-4 mb-8 animate-fade-up" style={{ animationDelay: "0.3s" }}>
+          <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
             <BookingButton variant="large">
               Заявка за директна резервация
             </BookingButton>
@@ -57,38 +46,6 @@ export const Hero = () => {
             >
               Разгледай апартаментите
             </a>
-          </div>
-          
-          {/* Clarification note */}
-          <div className="text-xs text-background/80 mt-6 animate-fade-up bg-background/10 rounded-lg px-4 py-3 max-w-lg" style={{ animationDelay: "0.35s" }}>
-            <p className="font-medium mb-1">*СПА, басейн и закуска НЕ са част от апартамента.</p>
-            <p>Предоставят се от външен хотел, по желание, срещу допълнително заплащане.</p>
-          </div>
-
-          {/* Main Features - moved below fold */}
-          <div className="flex flex-wrap gap-3 mb-4 mt-16 animate-fade-up" style={{ animationDelay: "0.4s" }}>
-            {mainFeatures.map((feature) => (
-              <div
-                key={feature.label}
-                className="flex items-center gap-2 bg-background/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm"
-              >
-                <feature.icon size={16} className="text-primary" />
-                <span>{feature.label}</span>
-              </div>
-            ))}
-          </div>
-          
-          {/* Extra Features - smaller, secondary */}
-          <div className="flex flex-wrap gap-2 animate-fade-up" style={{ animationDelay: "0.45s" }}>
-            {extraFeatures.map((feature) => (
-              <div
-                key={feature.label}
-                className="flex items-center gap-1.5 bg-background/5 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs text-background/70"
-              >
-                <feature.icon size={12} className="text-primary/70" />
-                <span>{feature.label}</span>
-              </div>
-            ))}
           </div>
         </div>
       </div>
