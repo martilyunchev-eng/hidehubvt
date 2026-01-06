@@ -48,7 +48,7 @@ const idealFor = [
   {
     icon: Users,
     title: "Семейна почивка",
-    description: "Просторни апартаменти с всички удобства за комфортна семейна ваканция.",
+    description: "Просторен апартамент с всички удобства за комфортна семейна ваканция.",
   },
   {
     icon: Briefcase,
@@ -73,7 +73,7 @@ const Location = () => {
               Локация в сърцето на Велико Търново
             </h1>
             <p className="text-muted-foreground text-lg mb-8">
-              Hide Hub Guest Apartments се намира на тиха улица в близост до историческите 
+              Hide Hub Guest Apart се намира на тиха улица в близост до историческите 
               забележителности и центъра на града.
             </p>
             <div className="inline-flex items-center gap-2 text-primary text-lg">
@@ -172,7 +172,7 @@ const Location = () => {
                 <h3 className="font-display text-xl font-semibold mb-4">С кола</h3>
                 <p className="text-muted-foreground mb-4">
                   Велико Търново е на около 220 км от София по магистрала „Хемус". 
-                  Апартаментите разполагат с безплатен частен паркинг.
+                  Апартаментът разполага с безплатен частен паркинг.
                 </p>
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li>• От София: ~2.5 часа</li>
@@ -185,7 +185,7 @@ const Location = () => {
                 <h3 className="font-display text-xl font-semibold mb-4">С обществен транспорт</h3>
                 <p className="text-muted-foreground mb-4">
                   Градът е добре свързан с автобусни линии от всички големи градове. 
-                  Автогарата е на около 10 минути пеша от апартаментите.
+                  Автогарата е на около 10 минути пеша от апартамента.
                 </p>
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li>• Автобуси от София, Пловдив, Варна</li>

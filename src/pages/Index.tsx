@@ -179,10 +179,10 @@ const Index = () => {
         <div className="container-custom">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
-              Модерни апартаменти за <span className="text-gradient">незабравим престой</span>
+              Модерен апартамент за <span className="text-gradient">незабравим престой</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              Напълно оборудвани апартаменти с кухня, WiFi, климатик и Smart TV. 
+              Напълно оборудван апартамент с кухня, WiFi, климатик и Smart TV. 
               Оценка 9.9/10 от над 200 отзива в Booking.com.
             </p>
           </div>
@@ -257,7 +257,7 @@ const Index = () => {
               to="/apartments"
               className="inline-flex items-center gap-2 text-primary font-semibold hover:gap-3 transition-all"
             >
-              Вижте всички детайли за апартаментите
+              Вижте всички детайли за апартамента
               <ArrowRight size={20} />
             </Link>
           </div>
