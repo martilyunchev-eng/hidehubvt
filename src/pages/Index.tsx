@@ -22,7 +22,27 @@ import apartment3 from "@/assets/apartment-3.png";
 import apartmentInterior1 from "@/assets/apartment-interior-1.png";
 import apartmentInterior2 from "@/assets/apartment-interior-2.png";
 
-const amenities = [
+// Основни удобства (част от апартамента)
+const mainAmenities = [
+  {
+    icon: Wifi,
+    title: "Бърз WiFi",
+    description: "Високоскоростен интернет 126 Mbps за работа или забавление.",
+  },
+  {
+    icon: Car,
+    title: "Паркинг",
+    description: "Само с предварителна заявка при резервация. Без заявка паркомястото не е гарантирано.",
+  },
+  {
+    icon: Thermometer,
+    title: "Климатизация",
+    description: "Климатик във всяко помещение за идеална температура.",
+  },
+];
+
+// Допълнителни екстри (външни услуги)
+const extraAmenities = [
   {
     icon: Waves,
     title: "Закрит басейн*",
@@ -34,24 +54,9 @@ const amenities = [
     description: "Не е част от апартамента. Предоставя се от външен хотел, по желание, срещу допълнително заплащане.",
   },
   {
-    icon: Car,
-    title: "Паркинг",
-    description: "Само с предварителна заявка при резервация. Без заявка паркомястото не е гарантирано.",
-  },
-  {
-    icon: Wifi,
-    title: "Бърз WiFi",
-    description: "Високоскоростен интернет 126 Mbps за работа или забавление.",
-  },
-  {
     icon: Coffee,
     title: "Закуска на бюфет*",
     description: "Не е част от апартамента. Предоставя се от външен хотел, по желание, срещу допълнително заплащане.",
-  },
-  {
-    icon: Thermometer,
-    title: "Климатизация",
-    description: "Климатик във всяко помещение за идеална температура.",
   },
 ];
 
@@ -221,10 +226,21 @@ const Index = () => {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {amenities.map((amenity) => (
+          {/* Основни удобства */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+            {mainAmenities.map((amenity) => (
               <AmenityCard key={amenity.title} {...amenity} />
             ))}
+          </div>
+
+          {/* Допълнителни екстри - по-малки */}
+          <div className="mt-8">
+            <p className="text-sm text-muted-foreground mb-4 text-center">Допълнителни екстри (външни услуги срещу заплащане)</p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {extraAmenities.map((amenity) => (
+                <AmenityCard key={amenity.title} {...amenity} className="p-4 [&_h3]:text-base [&_.w-12]:w-10 [&_.h-12]:h-10 [&_svg]:w-5 [&_svg]:h-5" />
+              ))}
+            </div>
           </div>
 
           <div className="text-center mt-12">
