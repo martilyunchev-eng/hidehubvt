@@ -138,10 +138,10 @@ const Location = () => {
         <div className="container-custom">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
-              За кого е подходящо
+              За кого е подходящ
             </h2>
             <p className="text-muted-foreground text-lg">
-              Hide Hub е идеалният избор за различни типове гости, търсещи комфорт и качество.
+              Hide Hub Guest Apart е идеален избор както за романтичен уикенд, така и за семейна почивка, делово пътуване или престой на задочни студенти по време на сесии и учебни ангажименти. Тук гостите могат да се насладят на спокойствие, удобство и специално усещане за домашен комфорт.
             </p>
           </div>
 
