@@ -118,7 +118,7 @@ const Apartments = () => {
               </div>
               
               <div className="bg-secondary rounded-lg p-6">
-                <h3 className="font-semibold text-foreground mb-3">Къде се намират?</h3>
+                <h3 className="font-semibold text-foreground mb-3">Къде се намира?</h3>
                 <p>
                   Адрес: <strong>ул. Сава Пенев 3, Велико Търново 5000, България</strong>. 
                   Централна локация на пешеходно разстояние от крепостта Царевец, 
