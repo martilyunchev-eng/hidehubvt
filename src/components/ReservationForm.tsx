@@ -9,6 +9,7 @@ import { CalendarIcon, Send } from "lucide-react";
 import { format } from "date-fns";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
+import { supabase } from "@/integrations/supabase/client";
 
 export const ReservationForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -30,21 +31,39 @@ export const ReservationForm = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      const { error } = await supabase.functions.invoke("send-contact-email", {
+        body: {
+          type: "reservation",
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          checkIn: checkInDate ? format(checkInDate, "dd.MM.yyyy") : undefined,
+          checkOut: checkOutDate ? format(checkOutDate, "dd.MM.yyyy") : undefined,
+          guests: formData.guests,
+          message: formData.message,
+        },
+      });
 
-    toast.success("Вашата заявка е изпратена успешно. Ще се свържем с вас за потвърждение.");
-    
-    setFormData({
-      name: "",
-      phone: "",
-      email: "",
-      guests: "",
-      message: "",
-    });
-    setCheckInDate(undefined);
-    setCheckOutDate(undefined);
-    setIsSubmitting(false);
+      if (error) throw error;
+
+      toast.success("Вашата заявка е изпратена успешно. Ще се свържем с вас за потвърждение.");
+      
+      setFormData({
+        name: "",
+        phone: "",
+        email: "",
+        guests: "",
+        message: "",
+      });
+      setCheckInDate(undefined);
+      setCheckOutDate(undefined);
+    } catch (error) {
+      console.error("Error sending reservation:", error);
+      toast.error("Възникна проблем при изпращането. Моля, опитайте отново.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
