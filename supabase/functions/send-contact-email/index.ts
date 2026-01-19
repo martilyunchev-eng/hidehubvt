@@ -61,7 +61,7 @@ const handler = async (req: Request): Promise<Response> => {
 
     const emailResponse = await resend.emails.send({
       from: "Hide Hub Guest Apart <onboarding@resend.dev>",
-      to: ["marti.lyunchev@gmail.com"],
+      to: ["lyunchev@gmail.com"],
       reply_to: email,
       subject: subject,
       html: htmlContent,
