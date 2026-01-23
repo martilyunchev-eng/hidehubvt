@@ -1,6 +1,15 @@
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -12,3 +21,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://hidehubvt.com/sitemap.xml

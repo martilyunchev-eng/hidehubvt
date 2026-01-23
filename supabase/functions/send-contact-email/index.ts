@@ -1,7 +1,12 @@
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { Resend } from "https://esm.sh/resend@2.0.0";
 
-const resend = new Resend(Deno.env.get("RESEND_API_KEY"));
+const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY");
+
+// Log API key status (first 10 chars only for security)
+console.log("RESEND_API_KEY status:", RESEND_API_KEY ? `Set (${RESEND_API_KEY.substring(0, 10)}...)` : "NOT SET!");
+
+const resend = new Resend(RESEND_API_KEY);
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -60,23 +65,33 @@ const handler = async (req: Request): Promise<Response> => {
     }
 
     const emailResponse = await resend.emails.send({
-      from: "Hide Hub Guest Apart <onboarding@resend.dev>",
-      to: ["lyunchev@gmail.com"],
+      from: "Hide Hub Guest Apart <noreply@hidehubvt.com>",
+      to: ["hide_hub_guest_apart@abv.bg"], // Resend verified email hide_hub_guest_apart@abv.bg
       reply_to: email,
       subject: subject,
       html: htmlContent,
     });
 
-    console.log("Email sent successfully:", emailResponse);
+    console.log("Email sent successfully:", JSON.stringify(emailResponse));
 
-    return new Response(JSON.stringify({ success: true }), {
+    return new Response(JSON.stringify({ success: true, data: emailResponse }), {
       status: 200,
       headers: { "Content-Type": "application/json", ...corsHeaders },
     });
   } catch (error: any) {
     console.error("Error sending email:", error);
+    console.error("Error details:", JSON.stringify({
+      message: error.message,
+      name: error.name,
+      stack: error.stack,
+    }));
+
     return new Response(
-      JSON.stringify({ error: error.message }),
+      JSON.stringify({
+        error: error.message,
+        details: error.toString(),
+        hasApiKey: !!RESEND_API_KEY,
+      }),
       {
         status: 500,
         headers: { "Content-Type": "application/json", ...corsHeaders },
