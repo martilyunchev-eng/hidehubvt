@@ -1,0 +1,17 @@
+name: Supabase Keep Alive
+
+on:
+  schedule:
+    - cron: "0 6 */2 * *" # every 2 days at 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase Edge Function
+        run: |
+          curl -L -X POST 'https://juuteskcdnlrsnevjzsg.supabase.co/functions/v1/ping-pong'
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp1dXRlc2tjZG5scnNuZXZqenNnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njg4Mzc5MjgsImV4cCI6MjA4NDQxMzkyOH0.BSjtfrpmOsX8NmBhb1ZIB4IBOb_kq_gV7FD9cQQ8qeM'
+  -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp1dXRlc2tjZG5scnNuZXZqenNnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njg4Mzc5MjgsImV4cCI6MjA4NDQxMzkyOH0.BSjtfrpmOsX8NmBhb1ZIB4IBOb_kq_gV7FD9cQQ8qeM'
+  -H 'Content-Type: application/json'
